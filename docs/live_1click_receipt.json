@@ -1,0 +1,556 @@
+{
+  "project": "bnb-near-confidential-intents",
+  "version": "0.1.0",
+  "budget_spent_usd": 0.0,
+  "disclosure": {
+    "live_1click_readonly": "LIVE_1CLICK_READONLY_QUOTE: Real https://1click.chaindefuser.com/v0/tokens and POST /v0/quote (dry=true) responses verified with official Ed25519 manager key.",
+    "confidential_envelope": "LOCAL_CONFIDENTIAL_ENVELOPE_SIMULATION: Client-side SHA-256 commit-reveal, amount bucketing, recipient unlinkability, and solver minimal-disclosure policy audit.",
+    "near_private_shard_note": "Foreign-to-foreign public chain deposits/withdrawals remain linkable on-chain if timed/sized identically (per docs.near-intents.org confidential-swaps); client bucketing + stealth commitments harden pre-settlement RFQ privacy."
+  },
+  "live_1click_snapshot": {
+    "api_base_url": "https://1click.chaindefuser.com",
+    "captured_at_utc": "2026-12-17T13:15:13Z",
+    "total_tokens_count": 235,
+    "supported_blockchains_count": 39,
+    "supported_blockchains": [
+      "abs",
+      "adi",
+      "aleo",
+      "aptos",
+      "arb",
+      "avax",
+      "base",
+      "bch",
+      "bera",
+      "bsc",
+      "btc",
+      "cardano",
+      "dash",
+      "doge",
+      "eth",
+      "fogo",
+      "gnosis",
+      "hood",
+      "hypercore",
+      "ltc",
+      "miden",
+      "monad",
+      "movement",
+      "near",
+      "op",
+      "plasma",
+      "pol",
+      "prl",
+      "qtc",
+      "scroll",
+      "sol",
+      "starknet",
+      "stellar",
+      "sui",
+      "ton",
+      "tron",
+      "xlayer",
+      "xrp",
+      "zec"
+    ],
+    "bsc_tokens_count": 16,
+    "bsc_tokens": [
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_11111111111111111111",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "BNB(DEPRECATED)",
+        "price": 435.92,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "coingeckoId": "binancecoin"
+      },
+      {
+        "assetId": "nep141:bnb.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "BNB",
+        "price": 435.92,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "coingeckoId": "binancecoin"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_12zbnsg6xndDVj25QyL82YMPudb",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "ASTER(DEPRECATED)",
+        "price": 0.397388,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x000ae314e2a2172a039b26378814c252734f556a",
+        "coingeckoId": "aster-2"
+      },
+      {
+        "assetId": "nep141:bnb-0x000ae314e2a2172a039b26378814c252734f556a.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "ASTER",
+        "price": 0.397388,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x000ae314e2a2172a039b26378814c252734f556a",
+        "coingeckoId": "aster-2"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_2w93GqMcEmQFDru84j3HZZWt557r",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "USDC(DEPRECATED)",
+        "price": 0.999587,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "coingeckoId": "usd-coin"
+      },
+      {
+        "assetId": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "USDC",
+        "price": 0.999587,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "coingeckoId": "usd-coin"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "USDT(DEPRECATED)",
+        "price": 0.999153,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x55d398326f99059ff775485246999027b3197955",
+        "coingeckoId": "tether"
+      },
+      {
+        "assetId": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "USDT",
+        "price": 0.999153,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x55d398326f99059ff775485246999027b3197955",
+        "coingeckoId": "tether"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_28V9BijGeZDBFEEtkAcnJo4tPRH4",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "SWEAT(DEPRECATED)",
+        "price": 5.075e-05,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x510ad22d8c956dcc20f68932861f54a591001283",
+        "coingeckoId": "sweatcoin"
+      },
+      {
+        "assetId": "nep141:bnb-0x510ad22d8c956dcc20f68932861f54a591001283.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "SWEAT",
+        "price": 5.075e-05,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x510ad22d8c956dcc20f68932861f54a591001283",
+        "coingeckoId": "sweatcoin"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_24S22V8GMmQN8t6PbCdRb3mBewAd",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "RHEA(DEPRECATED)",
+        "price": 0.0216232,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x4c067de26475e1cefee8b8d1f6e2266b33a2372e",
+        "coingeckoId": "rhea-2"
+      },
+      {
+        "assetId": "nep141:bnb-0x4c067de26475e1cefee8b8d1f6e2266b33a2372e.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "RHEA",
+        "price": 0.0216232,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x4c067de26475e1cefee8b8d1f6e2266b33a2372e",
+        "coingeckoId": "rhea-2"
+      },
+      {
+        "assetId": "nep245:v2_1.omni.hot.tg:56_SZzgw3HSudhZcTwPWUTi2RJB19t",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "NEAR(DEPRECATED)",
+        "price": 2.32,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x1fa4a73a3f0133f0025378af00236f3abdee5d63",
+        "coingeckoId": "near"
+      },
+      {
+        "assetId": "nep141:bnb-0x1fa4a73a3f0133f0025378af00236f3abdee5d63.omdep.near",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "NEAR",
+        "price": 2.32,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x1fa4a73a3f0133f0025378af00236f3abdee5d63",
+        "coingeckoId": "near"
+      },
+      {
+        "assetId": "1cs_v1:bsc:bep20:0x5382555840ef9f54ef6d3ee5da60f12bcabf4b87",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "nrUsdt",
+        "price": 0.999153,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x5382555840ef9f54ef6d3ee5da60f12bcabf4b87",
+        "coingeckoId": "tether"
+      },
+      {
+        "assetId": "1cs_v1:bsc:bep20:0x1a6659d434482a2b1694098c6757a62a8619cf12",
+        "decimals": 18,
+        "blockchain": "bsc",
+        "symbol": "AURORA",
+        "price": 0.02691267,
+        "priceUpdatedAt": "2026-12-17T13:14:31.912Z",
+        "contractAddress": "0x1a6659d434482a2b1694098c6757a62a8619cf12",
+        "coingeckoId": "aurora-near"
+      }
+    ],
+    "live_quotes": [
+      {
+        "route_id": "bsc-bnb-to-near-wnear",
+        "label": "BSC BNB (0.1 BNB) -> NEAR wNEAR",
+        "mode": "LIVE_1CLICK_READONLY_QUOTE",
+        "http_status": 201,
+        "manager_public_key": "ed25519:reYaWhvwu8Jzo3WUM3zhn6VrhuMEF4eADL17qtRVifc",
+        "quote_hash": "9XXcbCHAQbiBJeC22uXNWzHavicvzjaDz4L2normeCJL",
+        "ed25519_signature_verified": true,
+        "response": {
+          "quote": {
+            "amountIn": "100000000000000000",
+            "amountInFormatted": "0.1",
+            "amountInUsd": "43.592000000000",
+            "minAmountIn": "100000000000000000",
+            "amountOut": "18723867402064758344010933",
+            "amountOutFormatted": "18.723867402064758344010933",
+            "amountOutUsd": "43.439372372790",
+            "minAmountOut": "18536628728044110760570823",
+            "timeEstimate": 35,
+            "refundFee": "22939988989263",
+            "withdrawFee": "0"
+          },
+          "quoteRequest": {
+            "dry": true,
+            "depositMode": "SIMPLE",
+            "swapType": "EXACT_INPUT",
+            "slippageTolerance": 100,
+            "originAsset": "nep141:bnb.omdep.near",
+            "depositType": "ORIGIN_CHAIN",
+            "destinationAsset": "nep141:wrap.near",
+            "amount": "100000000000000000",
+            "refundTo": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+            "refundType": "ORIGIN_CHAIN",
+            "recipient": "root.near",
+            "recipientType": "DESTINATION_CHAIN",
+            "deadline": "2026-12-17T13:25:09.000Z",
+            "confidentiality": "public",
+            "quoteWaitingTimeMs": 0,
+            "insured": false,
+            "appFees": []
+          },
+          "signature": "ed25519:36Xw5Avkrq3SFA9rMpqFcnsdXrCsckBSUketTQ4A1d18BxoFqeXVTGwvh183WiURsQk8yDTGBk7wDDreJ1eKm96b",
+          "timestamp": "2026-12-17T13:15:13.265Z",
+          "correlationId": "f27eea9e-6ef4-4f85-8d3a-3fcd7499a18b"
+        }
+      },
+      {
+        "route_id": "bsc-usdt-to-arb-usdc",
+        "label": "BSC USDT (100 USDT) -> Arbitrum USDC",
+        "mode": "LIVE_1CLICK_READONLY_QUOTE",
+        "http_status": 201,
+        "manager_public_key": "ed25519:reYaWhvwu8Jzo3WUM3zhn6VrhuMEF4eADL17qtRVifc",
+        "quote_hash": "eStcNfQJhT6QxUDR7veKo4hgyaF7MSkPfnoX2emhzNZ",
+        "ed25519_signature_verified": true,
+        "response": {
+          "quote": {
+            "amountIn": "100000000000000000000",
+            "amountInFormatted": "100.0",
+            "amountInUsd": "99.915300000000",
+            "minAmountIn": "100000000000000000000",
+            "amountOut": "99846455",
+            "amountOutFormatted": "99.846455",
+            "amountOutUsd": "99.805218414085",
+            "minAmountOut": "99347222",
+            "timeEstimate": 36,
+            "refundFee": "10008477180370970",
+            "withdrawFee": "5300"
+          },
+          "quoteRequest": {
+            "dry": true,
+            "depositMode": "SIMPLE",
+            "swapType": "EXACT_INPUT",
+            "slippageTolerance": 50,
+            "originAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+            "depositType": "ORIGIN_CHAIN",
+            "destinationAsset": "nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near",
+            "amount": "100000000000000000000",
+            "refundTo": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+            "refundType": "ORIGIN_CHAIN",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+            "recipientType": "DESTINATION_CHAIN",
+            "deadline": "2026-12-17T13:25:10.000Z",
+            "confidentiality": "public",
+            "quoteWaitingTimeMs": 0,
+            "insured": false,
+            "appFees": []
+          },
+          "signature": "ed25519:5EtoZyHMydvUJQt8uAtKejpsV3zbvD8asmdwTd7SUKLqMno2gXadcYmkHEj4MkdbfGvV1oW9gqMmrF5ugqovJGp7",
+          "timestamp": "2026-12-17T13:15:14.733Z",
+          "correlationId": "af2639ab-2f72-4076-951b-0907b9e90f19"
+        }
+      },
+      {
+        "route_id": "bsc-usdc-to-base-usdc",
+        "label": "BSC USDC (250 USDC) -> Base USDC",
+        "mode": "LIVE_1CLICK_READONLY_QUOTE",
+        "http_status": 201,
+        "manager_public_key": "ed25519:reYaWhvwu8Jzo3WUM3zhn6VrhuMEF4eADL17qtRVifc",
+        "quote_hash": "8cujNz3PAdHNegU7qxk7ZeHWrUxL8oLJ1yEdQwj6VvJF",
+        "ed25519_signature_verified": true,
+        "response": {
+          "quote": {
+            "amountIn": "250000000000000000000",
+            "amountInFormatted": "250.0",
+            "amountInUsd": "249.896750000000",
+            "minAmountIn": "250000000000000000000",
+            "amountOut": "249925110",
+            "amountOutFormatted": "249.92511",
+            "amountOutUsd": "249.821890929570",
+            "minAmountOut": "248675484",
+            "timeEstimate": 37,
+            "refundFee": "10004131706594019",
+            "withdrawFee": "2400"
+          },
+          "quoteRequest": {
+            "dry": true,
+            "depositMode": "SIMPLE",
+            "swapType": "EXACT_INPUT",
+            "slippageTolerance": 50,
+            "originAsset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+            "depositType": "ORIGIN_CHAIN",
+            "destinationAsset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+            "amount": "250000000000000000000",
+            "refundTo": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+            "refundType": "ORIGIN_CHAIN",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+            "recipientType": "DESTINATION_CHAIN",
+            "deadline": "2026-12-17T13:25:11.000Z",
+            "confidentiality": "public",
+            "quoteWaitingTimeMs": 0,
+            "insured": false,
+            "appFees": []
+          },
+          "signature": "ed25519:5TZhbw7UsHHABVToyonGrd3iE7RCrAXCWHESSCBgL2irJ9jGuvhVtDpB9QEwwc9pMdeMuCsCNeLbTiPmo1HoasNy",
+          "timestamp": "2026-12-17T13:15:15.717Z",
+          "correlationId": "e3b0ed51-c22b-4b03-948e-93124ac73ebb"
+        }
+      }
+    ],
+    "confidential_auth_probe": {
+      "mode": "LIVE_1CLICK_CONFIDENTIAL_AUTH_PROBE",
+      "http_status": 401,
+      "fail_closed_auth_required": true,
+      "response": {
+        "message": "User authentication is required for confidential intent quotes",
+        "error": "Unauthorized",
+        "statusCode": 401,
+        "timestamp": "2026-12-17T13:15:16.687Z",
+        "path": "/v0/quote"
+      }
+    }
+  },
+  "confidential_envelopes": [
+    {
+      "route_label": "BSC BNB (0.1 BNB) -> NEAR wNEAR",
+      "envelope": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "mode": "LOCAL_CONFIDENTIAL_ENVELOPE_SIMULATION",
+        "intent_id": "conf-bsc-bnb-near-001",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb.omdep.near",
+        "destination_asset": "nep141:wrap.near",
+        "amount_bucket": "TIER_MICRO_0_50",
+        "slippage_bps_cap": 100,
+        "min_amount_out_floor": "18536628728044110760570823",
+        "deadline_iso": "2026-12-17T13:25:09.000Z",
+        "recipient_commitment": "3de3e123d666a7c74c0a356283a39cdf9d0ef23d06ad7249358c83909975aae8",
+        "refund_commitment": "ac3d487e1fb0addbc662587b7a6ec1d247be7ae93d329e860a1257da7bae3661",
+        "envelope_commitment": "4d29e2292d99f0bf5aa423d9fc65faf701c86f0eb182499327707e97b0f719a0",
+        "anchored_quote_hash": "9XXcbCHAQbiBJeC22uXNWzHavicvzjaDz4L2normeCJL",
+        "anchored_quote_signature": "ed25519:36Xw5Avkrq3SFA9rMpqFcnsdXrCsckBSUketTQ4A1d18BxoFqeXVTGwvh183WiURsQk8yDTGBk7wDDreJ1eKm96b"
+      },
+      "solver_rfq_payload": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "intent_id": "conf-bsc-bnb-near-001",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb.omdep.near",
+        "destination_asset": "nep141:wrap.near",
+        "amount_bucket": "TIER_MICRO_0_50",
+        "slippage_bps_cap": 100,
+        "deadline_iso": "2026-12-17T13:25:09.000Z",
+        "recipient_commitment": "3de3e123d666a7c74c0a356283a39cdf9d0ef23d06ad7249358c83909975aae8",
+        "refund_commitment": "ac3d487e1fb0addbc662587b7a6ec1d247be7ae93d329e860a1257da7bae3661",
+        "envelope_commitment": "4d29e2292d99f0bf5aa423d9fc65faf701c86f0eb182499327707e97b0f719a0",
+        "anchored_quote_hash": "9XXcbCHAQbiBJeC22uXNWzHavicvzjaDz4L2normeCJL"
+      },
+      "solver_audit": {
+        "passed": true,
+        "privacy_score": 100,
+        "violations": [],
+        "checks_passed": [
+          "coarse_amount_bucket_present",
+          "recipient_commitment_sha256_valid",
+          "refund_commitment_sha256_valid",
+          "envelope_commitment_sha256_valid",
+          "slippage_bound_enforced",
+          "zero_raw_address_or_exact_amount_leak"
+        ]
+      },
+      "reveal_sample": {
+        "intent_id": "conf-bsc-bnb-near-001",
+        "origin_asset": "nep141:bnb.omdep.near",
+        "destination_asset": "nep141:wrap.near",
+        "exact_amount_raw": "100000000000000000",
+        "amount_usd_est": 43.592,
+        "recipient": "shielded-vault-demo.near",
+        "refund_to": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+        "max_slippage_bps": 100,
+        "min_amount_out_raw": "18536628728044110760570823",
+        "deadline_iso": "2026-12-17T13:25:09.000Z",
+        "nonce": "10a1b2c3d4e5f601",
+        "salt_hex": "9f8e7d6c5b4a39281706f5e4d3c2b1a0"
+      }
+    },
+    {
+      "route_label": "BSC USDT (100 USDT) -> Arbitrum USDC",
+      "envelope": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "mode": "LOCAL_CONFIDENTIAL_ENVELOPE_SIMULATION",
+        "intent_id": "conf-bsc-usdt-arb-002",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "destination_asset": "nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near",
+        "amount_bucket": "TIER_RETAIL_50_500",
+        "slippage_bps_cap": 50,
+        "min_amount_out_floor": "99347222",
+        "deadline_iso": "2026-12-17T13:25:10.000Z",
+        "recipient_commitment": "440246707c03c69d5f29209fb8fe69db4fd35efcc2a82dbf6eb1767e97f98148",
+        "refund_commitment": "c6776c1cd718875c19a694c44a8d705d8d50a69482f6d33d56d31c240ce4d3ad",
+        "envelope_commitment": "1677cc971d4b11bf3101ef5a9c58c3ef727e10f4d77ee1b6f4fd225726fd35f5",
+        "anchored_quote_hash": "eStcNfQJhT6QxUDR7veKo4hgyaF7MSkPfnoX2emhzNZ",
+        "anchored_quote_signature": "ed25519:5EtoZyHMydvUJQt8uAtKejpsV3zbvD8asmdwTd7SUKLqMno2gXadcYmkHEj4MkdbfGvV1oW9gqMmrF5ugqovJGp7"
+      },
+      "solver_rfq_payload": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "intent_id": "conf-bsc-usdt-arb-002",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "destination_asset": "nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near",
+        "amount_bucket": "TIER_RETAIL_50_500",
+        "slippage_bps_cap": 50,
+        "deadline_iso": "2026-12-17T13:25:10.000Z",
+        "recipient_commitment": "440246707c03c69d5f29209fb8fe69db4fd35efcc2a82dbf6eb1767e97f98148",
+        "refund_commitment": "c6776c1cd718875c19a694c44a8d705d8d50a69482f6d33d56d31c240ce4d3ad",
+        "envelope_commitment": "1677cc971d4b11bf3101ef5a9c58c3ef727e10f4d77ee1b6f4fd225726fd35f5",
+        "anchored_quote_hash": "eStcNfQJhT6QxUDR7veKo4hgyaF7MSkPfnoX2emhzNZ"
+      },
+      "solver_audit": {
+        "passed": true,
+        "privacy_score": 100,
+        "violations": [],
+        "checks_passed": [
+          "coarse_amount_bucket_present",
+          "recipient_commitment_sha256_valid",
+          "refund_commitment_sha256_valid",
+          "envelope_commitment_sha256_valid",
+          "slippage_bound_enforced",
+          "zero_raw_address_or_exact_amount_leak"
+        ]
+      },
+      "reveal_sample": {
+        "intent_id": "conf-bsc-usdt-arb-002",
+        "origin_asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "destination_asset": "nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near",
+        "exact_amount_raw": "100000000000000000000",
+        "amount_usd_est": 99.9153,
+        "recipient": "0x8626f6940E2eb28930eFb4CeF49B2d1F2C9C1199",
+        "refund_to": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+        "max_slippage_bps": 50,
+        "min_amount_out_raw": "99347222",
+        "deadline_iso": "2026-12-17T13:25:10.000Z",
+        "nonce": "20a1b2c3d4e5f602",
+        "salt_hex": "0a1b2c3d4e5f60718293a4b5c6d7e8f9"
+      }
+    },
+    {
+      "route_label": "BSC USDC (250 USDC) -> Base USDC",
+      "envelope": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "mode": "LOCAL_CONFIDENTIAL_ENVELOPE_SIMULATION",
+        "intent_id": "conf-bsc-usdc-base-003",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+        "destination_asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+        "amount_bucket": "TIER_RETAIL_50_500",
+        "slippage_bps_cap": 50,
+        "min_amount_out_floor": "248675484",
+        "deadline_iso": "2026-12-17T13:25:11.000Z",
+        "recipient_commitment": "e5362f6a80078240335385ac44cd47787e5a318053922a43466e2079e3a1377e",
+        "refund_commitment": "89a89ee96de79d8e0a3672613a5936f26b1e9e2935a30daa410791f87695896b",
+        "envelope_commitment": "6a362359d9d2c7d8a3c607aed4ff8b55aecbe2f4ae9071a03ee573be73ba9f34",
+        "anchored_quote_hash": "8cujNz3PAdHNegU7qxk7ZeHWrUxL8oLJ1yEdQwj6VvJF",
+        "anchored_quote_signature": "ed25519:5TZhbw7UsHHABVToyonGrd3iE7RCrAXCWHESSCBgL2irJ9jGuvhVtDpB9QEwwc9pMdeMuCsCNeLbTiPmo1HoasNy"
+      },
+      "solver_rfq_payload": {
+        "schema_version": "BNB_NEAR_CONF_INTENT_V1",
+        "intent_id": "conf-bsc-usdc-base-003",
+        "origin_chain": "bsc",
+        "origin_asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+        "destination_asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+        "amount_bucket": "TIER_RETAIL_50_500",
+        "slippage_bps_cap": 50,
+        "deadline_iso": "2026-12-17T13:25:11.000Z",
+        "recipient_commitment": "e5362f6a80078240335385ac44cd47787e5a318053922a43466e2079e3a1377e",
+        "refund_commitment": "89a89ee96de79d8e0a3672613a5936f26b1e9e2935a30daa410791f87695896b",
+        "envelope_commitment": "6a362359d9d2c7d8a3c607aed4ff8b55aecbe2f4ae9071a03ee573be73ba9f34",
+        "anchored_quote_hash": "8cujNz3PAdHNegU7qxk7ZeHWrUxL8oLJ1yEdQwj6VvJF"
+      },
+      "solver_audit": {
+        "passed": true,
+        "privacy_score": 100,
+        "violations": [],
+        "checks_passed": [
+          "coarse_amount_bucket_present",
+          "recipient_commitment_sha256_valid",
+          "refund_commitment_sha256_valid",
+          "envelope_commitment_sha256_valid",
+          "slippage_bound_enforced",
+          "zero_raw_address_or_exact_amount_leak"
+        ]
+      },
+      "reveal_sample": {
+        "intent_id": "conf-bsc-usdc-base-003",
+        "origin_asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+        "destination_asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+        "exact_amount_raw": "250000000000000000000",
+        "amount_usd_est": 249.89675,
+        "recipient": "0xdD2FD4581271e230360230F9337D5c0430Bf44C0",
+        "refund_to": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+        "max_slippage_bps": 50,
+        "min_amount_out_raw": "248675484",
+        "deadline_iso": "2026-12-17T13:25:11.000Z",
+        "nonce": "30a1b2c3d4e5f603",
+        "salt_hex": "11223344556677889900aabbccddeeff"
+      }
+    }
+  ],
+  "bundle_sha256": "37a665a962147944d4aa2d9b55d4c7e8cf4397f40d03012f6936aff6fc4104c7"
+}
